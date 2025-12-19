@@ -12,5 +12,13 @@ Scenario: Think I am an HR partner for my companies a sales organisation and I h
 
 Two tips here:
 First is to cut clutter
+Second is make the detail consistent
+
+Now let's talk about the removal of clutter which means our visualisation contains element that we do not require.
+# keep only necessary information and remove unnecessary information
+
+Then make sure all graphs consistent--remove any inconsistencies
+
+For stellar story combine all graphs into one. 
 
 Time 5:58
