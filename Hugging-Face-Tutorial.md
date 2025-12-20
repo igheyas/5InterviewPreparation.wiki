@@ -126,4 +126,21 @@ dictionary pack: the key input ids, we also have attention mask.
 Now let's focus on input IDs. When we compare input IDs with token IDs, then we can see input IDs have exact same tokens as token IDs
 <img width="2250" height="76" alt="image" src="https://github.com/user-attachments/assets/006f65de-51b9-433d-b6c2-f6657e376fe4" />
 Besides here we have this 101 and 102 token--this are just start and end of the string token. These input IDs are what we can pass to our model later to do the predictions manually. 
-time: 13:01
+We can also use multiple sentences for our tokenisers.
+
+Most models have training data and we pass this strings as training data and we then pass it in batch to tokeniser:
+<img width="1548" height="164" alt="image" src="https://github.com/user-attachments/assets/cfd21f9f-3230-4086-a99a-79ce4114dfef" />
+<img width="1678" height="398" alt="image" src="https://github.com/user-attachments/assets/9d7497c0-8679-4731-9869-f1dcbd4781f0" />
+We also say truncation is equal to true:
+<img width="1318" height="194" alt="image" src="https://github.com/user-attachments/assets/8e389d61-e7aa-401a-80f6-943bce689e85" />
+Then we say max_length=412
+<img width="1586" height="114" alt="image" src="https://github.com/user-attachments/assets/97761788-7ff5-4159-93e3-81296ae73ae9" />
+pt means pytorch
+<img width="2004" height="200" alt="image" src="https://github.com/user-attachments/assets/be92319d-b156-4ebd-98c0-a6722a329bdc" />
+This will sure all of our samples in our batch has the same length. In this case we want a pytorch tensor returned directly. Later, I will show you what is the different if you do not use tensor_returns. Let's first print this batch and see how it looks like:
+<img width="1922" height="296" alt="image" src="https://github.com/user-attachments/assets/8e3eca53-1808-4f65-8641-d7f37c61da96" />
+
+Then we see we get a dictionary and again and then we see keys attention IDs, attention mask.  
+<img width="2574" height="452" alt="image" src="https://github.com/user-attachments/assets/0c9ece2b-b2f0-4100-9ec3-039f5ed5c90c" />
+So the first one is for first sentence and the second one is for the second sentence. 
+time: 15:01
