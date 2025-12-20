@@ -83,5 +83,27 @@ So now that we have created this:
 We can now give actual model instead of just giving string to the classifier pipeline, so we can say out model equals to our model and our tokenizer equals to our tokenizer:
 <img width="1720" height="568" alt="image" src="https://github.com/user-attachments/assets/2410c0cb-9702-4409-adeb-bda382f48d50" />
 
-Now if we run this we should still get the same results because these are the default versions. 
-time: 9:00
+Now if we run this we should still get the same results because these are the default versions and yes we still get the same result.
+
+In the later, if you want to use a different model or tokeniser then you know how you can switch this. 
+
+Now instead of using this pipeline, let's see how we can use this model and tokeniser directly and do some of these steps manually. This will give you a little bit more flexibility. 
+<img width="1448" height="172" alt="image" src="https://github.com/user-attachments/assets/71e94e91-a5f0-45c9-a7a7-0d8276a48170" />
+
+ So down here let's first use the tokeniser and see what this does
+
+See last two lines:
+
+<img width="2392" height="914" alt="image" src="https://github.com/user-attachments/assets/7b5ef98e-72b8-46ca-9db6-d37129b4e756" />
+So the first of the above two lines we have called Tokeniser.tokenize() function and then string/sentence we want to tokenise. Then once we have got the tokens we can use them to get token ids out of it. 
+
+<img width="1878" height="212" alt="image" src="https://github.com/user-attachments/assets/8b3f0229-689f-42af-9d63-4edd44cd1a07" />
+
+This is one way how to do this or we can do this directly by saying 
+<img width="1796" height="160" alt="image" src="https://github.com/user-attachments/assets/cbbf52ef-7528-4a9b-bf3b-60eb2eb3bc10" />
+
+Now if we print these three variables to see the difference among them:
+<img width="840" height="286" alt="image" src="https://github.com/user-attachments/assets/fc4559ec-b09c-429f-a5aa-5d521a589939" />
+<img width="2104" height="632" alt="image" src="https://github.com/user-attachments/assets/0fbcb5bb-83e3-40c6-864b-f744fd6da931" />
+
+time: 11:07
