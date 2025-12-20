@@ -76,5 +76,12 @@ Autotokeniserformodelclassification' is also a generic class but a little bit mo
  So if you want to use 'TensorFlow' you need to use tf.automodelforsequenceclassification. The rest are the same.
 Now after importing this we can create two instances of this
 <img width="1806" height="482" alt="image" src="https://github.com/user-attachments/assets/d2e264d3-a1dd-4186-ae7b-76a199d029c2" />
+So this dot function is very important function in hugging face. 
+So now that we have created this:
+<img width="1412" height="172" alt="image" src="https://github.com/user-attachments/assets/78699d98-25bf-41be-8afc-27263752d45d" />
 
-time: 7:02
+We can now give actual model instead of just giving string to the classifier pipeline, so we can say out model equals to our model and our tokenizer equals to our tokenizer:
+<img width="1720" height="568" alt="image" src="https://github.com/user-attachments/assets/2410c0cb-9702-4409-adeb-bda382f48d50" />
+
+Now if we run this we should still get the same results because these are the default versions. 
+time: 9:00
