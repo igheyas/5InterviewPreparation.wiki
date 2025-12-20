@@ -61,4 +61,11 @@ So what we can do is we can specify the model name and I'll show you where I get
 <img width="1968" height="674" alt="image" src="https://github.com/user-attachments/assets/d95c1e92-0905-494e-b93e-b21e73e1ebab" />
 
 In this case this is the English dataset from that stanford sentiment treebank version 2. So now if we have the model name, we can give this to our model with the argument.
-Now we'll switch this and see how we can use different models. First of all run this again and see this is still the same. We see this is still the same results, so it is worked and now we just use tis string to define out model. Now let's have a different approach. 
+Now we'll switch this and see how we can use different models. First of all run this again and see this is still the same. We see this is still the same results, so it is worked and now we just use tis string to define out model. Now let's have a different approach to define our model and also a tokenizer. This will give us a little bit more flexibility later. 
+To do this, we want to say from transformer we want import an auto-tokenizer and an automodel for sequence classification and this is just a generic class for tokeniser
+
+<img width="1866" height="766" alt="image" src="https://github.com/user-attachments/assets/65b23dac-8c23-4708-9c59-d1978c92337c" />
+
+<img width="1866" height="766" alt="image" src="https://github.com/user-attachments/assets/c15d1589-0b78-431d-b41c-242e7d579471" />
+
+time: 7:02
