@@ -153,4 +153,14 @@ with two asterisk--we unpack. In tansorflow we don't do this.
 <img width="828" height="212" alt="image" src="https://github.com/user-attachments/assets/66344e5c-f92f-480e-be67-af4eb76de568" />
 
 These are just the raw values.
-time: 16:26
+For actual predcition probabilities we can use softmax:
+<img width="1040" height="168" alt="image" src="https://github.com/user-attachments/assets/d83a1d8b-4642-43dd-873b-bc0c2af74f06" />
+
+dim=dimension which is 1. Now print this. 
+
+<img width="1134" height="406" alt="image" src="https://github.com/user-attachments/assets/99b045b7-8ac8-40f5-98b5-3bccc55bb9ec" />
+
+Now let's do one more thing. Let's convert the label
+<img width="1648" height="606" alt="image" src="https://github.com/user-attachments/assets/51ef349a-af37-4cf8-aefd-e072d790094c" />
+
+time: 18:17
