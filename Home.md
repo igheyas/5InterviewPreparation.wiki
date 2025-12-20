@@ -2,7 +2,7 @@ Welcome to the 5InterviewPreparation wiki!
 
 # Topics
 1) [Data Reporting](https://github.com/igheyas/5InterviewPreparation/wiki/Data-Reporting)
-2) [Data Interrogation]()
+2) [Data Interrogation](https://github.com/igheyas/5InterviewPreparation/wiki/Data-Interrogation)
 3) [Hugging Face Tutorial]()
 # Needs to be learned
 1) Knowledge about generic Algorithm (applying analytical, statistical and machine learning algorithms)
