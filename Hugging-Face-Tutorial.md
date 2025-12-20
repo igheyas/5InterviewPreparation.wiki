@@ -16,3 +16,28 @@ Now let's start using transformers
 import some utilities that we need from pytorch libraries:
 
 <img width="814" height="234" alt="image" src="https://github.com/user-attachments/assets/4ac7b350-0652-4d99-bbd9-8c1b3f220a6c" />
+
+Then we create a pipline and we need to specify the task that we want to perform. In this case we want to perform 'sentiment_analysis"
+
+You can find different available task on the website:
+<img width="1708" height="902" alt="image" src="https://github.com/user-attachments/assets/f7f57899-3453-497e-bd12-82b848d0e8a3" />
+
+You can see sentiment analysis which is just an alias of text classification
+
+<img width="1326" height="952" alt="image" src="https://github.com/user-attachments/assets/198a2491-e900-4f97-883e-46c07c03691c" />
+ You also have an question answering pipeline or a text generation:
+<img width="1792" height="740" alt="image" src="https://github.com/user-attachments/assets/656c812a-e49d-461b-9913-22635b904aae" />
+
+--a generational or a conversational pipepline. so this is how we can define a pipeline.
+
+What a pipeline does is it gives a great and easy way to use model for inference and it abstract a lot of the things for you so you will see what I mean in a moment
+
+<img width="1680" height="564" alt="image" src="https://github.com/user-attachments/assets/951cc1a4-40a2-46be-b469-9965f79c05c7" />
+
+So we can now just use this classifier to classify some example text in inverted comma:
+
+<img width="2148" height="478" alt="image" src="https://github.com/user-attachments/assets/d54c2103-e4b7-4a27-83ef-2049504bc916" />
+
+Now prints the result and see how it looks like:
+
+<img width="1742" height="588" alt="image" src="https://github.com/user-attachments/assets/2187f72b-7977-4566-92dd-345f76bb76cb" />
