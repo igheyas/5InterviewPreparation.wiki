@@ -7,6 +7,9 @@ pip install transformers
 <img width="744" height="262" alt="image" src="https://github.com/user-attachments/assets/f81fa02e-49f1-4eca-92a7-67c489317448" />
 
 Or there's also a conda installation command that you can find on the installation page. 
+
+
+
  
 
 Now let's start using transformers
@@ -105,5 +108,22 @@ This is one way how to do this or we can do this directly by saying
 Now if we print these three variables to see the difference among them:
 <img width="840" height="286" alt="image" src="https://github.com/user-attachments/assets/fc4559ec-b09c-429f-a5aa-5d521a589939" />
 <img width="2104" height="632" alt="image" src="https://github.com/user-attachments/assets/0fbcb5bb-83e3-40c6-864b-f744fd6da931" />
+Now here is the results
+<img width="2568" height="452" alt="image" src="https://github.com/user-attachments/assets/d8fae3c9-9324-4ace-b86b-446f94a7b94f" />
 
-time: 11:07
+<img width="2450" height="246" alt="image" src="https://github.com/user-attachments/assets/ccb5353a-9c65-4f01-8cac-3ff766913df8" />
+
+In tokenizer.tokenize, we get a list of strings/words. Each word is a separate token. 
+
+Now when we convert these tokens into ID, we get the following ID:
+<img width="1718" height="68" alt="image" src="https://github.com/user-attachments/assets/66f6913c-190b-4b0e-acf0-4377591f5fec" />
+Each word has a very unique ID. This is basically the mathematical/numerical representation of tokens that our model then can understand. 
+
+If we call tokenizer directly, then we get a dictionary pack: 
+<img width="2572" height="108" alt="image" src="https://github.com/user-attachments/assets/d3542dbd-191e-4142-98d2-06d6abae6a5b" />
+dictionary pack: the key input ids, we also have attention mask. 
+<img width="2286" height="146" alt="image" src="https://github.com/user-attachments/assets/3dfec476-9cb2-401d-a756-d9d4540f4c2b" />
+Now let's focus on input IDs. When we compare input IDs with token IDs, then we can see input IDs have exact same tokens as token IDs
+<img width="2250" height="76" alt="image" src="https://github.com/user-attachments/assets/006f65de-51b9-433d-b6c2-f6657e376fe4" />
+Besides here we have this 101 and 102 token--this are just start and end of the string token. These input IDs are what we can pass to our model later to do the predictions manually. 
+time: 13:01
