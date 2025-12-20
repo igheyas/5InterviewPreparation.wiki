@@ -78,7 +78,34 @@ You can enable all of the following just to show you:
 <img width="1770" height="794" alt="image" src="https://github.com/user-attachments/assets/2471250b-2a9c-4f77-a45e-098a359382e1" />
 
 
+So if you want to see only Afganistan and India --then choose only those two. If you want to choose all at the same time then do that.
 
+<img width="1638" height="752" alt="image" src="https://github.com/user-attachments/assets/d3230923-52c4-40c9-924a-7d77502c686b" />
 
+This is your interactive dashboard. Also you have your filter by minimum population.
+
+<img width="1724" height="832" alt="image" src="https://github.com/user-attachments/assets/90ad79ca-5dd0-42f6-85bf-794a531bf38d" />
+
+...minimum and max all the way upto the right:
+<img width="1774" height="836" alt="image" src="https://github.com/user-attachments/assets/e26c49a5-64d7-43e9-91a8-7b19b810ecc1" />
+
+It also shows you error:
+<img width="1708" height="776" alt="image" src="https://github.com/user-attachments/assets/d006e847-09da-46ad-8ba6-24e8db2f5bcd" />
+
+There is error getting dropped in here
+<img width="1102" height="804" alt="image" src="https://github.com/user-attachments/assets/e65b00e2-0b48-4371-884a-8d82bf664bc4" />
+
+You can also download the visualisation as png file
+
+You can zoom in and out:
+<img width="1802" height="802" alt="image" src="https://github.com/user-attachments/assets/7e8be37b-7655-4fe5-b9ea-aac1fb63530b" />
+
+You have autoscale produced by plotly:
+
+<img width="1832" height="804" alt="image" src="https://github.com/user-attachments/assets/e08d6932-e236-4674-b137-8015d1848475" />
+
+Here is your x and y-axis.
+
+<img width="1696" height="718" alt="image" src="https://github.com/user-attachments/assets/2bd79a0f-d812-42dd-8628-232671e85c12" />
 
 Time: 26:23
