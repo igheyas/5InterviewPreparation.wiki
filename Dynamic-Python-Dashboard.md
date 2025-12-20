@@ -11,5 +11,9 @@ Let's go to jupyter notebook and start developing dashboard.
 Now we will write code for each of the above step
 <img width="1330" height="476" alt="image" src="https://github.com/user-attachments/assets/0c4035a6-8c67-464c-b249-367bc7c8495e" />
 <img width="1724" height="746" alt="image" src="https://github.com/user-attachments/assets/b02a710d-e997-4184-97e7-2ab7bc0020c7" />
+<img width="864" height="328" alt="image" src="https://github.com/user-attachments/assets/fe3c0b95-b670-4835-990a-9f43a5098888" />
+ We'll extract data from websites
 
-Time: 6:03
+<img width="1404" height="374" alt="image" src="https://github.com/user-attachments/assets/f649e9ac-a9a0-4ffc-b360-63e7ac52e3dc" />
+
+Time: 11:12
