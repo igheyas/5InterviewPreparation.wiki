@@ -162,5 +162,6 @@ dim=dimension which is 1. Now print this.
 
 Now let's do one more thing. Let's convert the label
 <img width="1648" height="606" alt="image" src="https://github.com/user-attachments/assets/51ef349a-af37-4cf8-aefd-e072d790094c" />
+<img width="2518" height="772" alt="image" src="https://github.com/user-attachments/assets/701a03f8-6b04-4d11-a4fa-8325050c8556" />
 
 time: 18:17
