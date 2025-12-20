@@ -15,5 +15,8 @@ Now we will write code for each of the above step
  We'll extract data from websites
 
 <img width="1404" height="374" alt="image" src="https://github.com/user-attachments/assets/f649e9ac-a9a0-4ffc-b360-63e7ac52e3dc" />
+<img width="1250" height="438" alt="image" src="https://github.com/user-attachments/assets/17adc57d-f339-4e27-984f-2e2102968a95" />
 
-Time: 11:12
+<img width="752" height="202" alt="image" src="https://github.com/user-attachments/assets/561be50b-d75e-471d-a345-1053e0ae954c" />
+
+Time: 13:10
