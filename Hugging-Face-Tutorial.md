@@ -41,3 +41,19 @@ So we can now just use this classifier to classify some example text in inverted
 Now prints the result and see how it looks like:
 
 <img width="1742" height="588" alt="image" src="https://github.com/user-attachments/assets/2187f72b-7977-4566-92dd-345f76bb76cb" />
+ and you see we get label as 'positive' and score 0.99:
+
+<img width="1952" height="980" alt="image" src="https://github.com/user-attachments/assets/d149979a-6f23-4f97-991e-8910aceca149" />
+
+So it is very confident that it is a positive sentence. 
+
+Now let's see some more things that we can do with this pipeline:
+We can add more sentence in a list and get the sentiment of all those sentences:
+
+<img width="1862" height="670" alt="image" src="https://github.com/user-attachments/assets/4c4dfad5-182b-4b61-84da-ac129c3fe6c3" />
+<img width="2166" height="764" alt="image" src="https://github.com/user-attachments/assets/174134d4-c291-4c61-955f-5e7e36f5eeed" />
+
+All right now you can see the label and score of each sentence. 
+
+So far we have only used a default pipeline with a default model.  Let's see how we can use concrete model and then also how we can use a concrete tokeniser.
+So what we can do is we can specify the model name and I'll show you where I get this model name or string in  a moment but for now this is basically just a distillbird model which is a smaller and faster version of bird.
