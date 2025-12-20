@@ -56,4 +56,9 @@ We can add more sentence in a list and get the sentiment of all those sentences:
 All right now you can see the label and score of each sentence. 
 
 So far we have only used a default pipeline with a default model.  Let's see how we can use concrete model and then also how we can use a concrete tokeniser.
-So what we can do is we can specify the model name and I'll show you where I get this model name or string in  a moment but for now this is basically just a distillbird model which is a smaller and faster version of bird.
+So what we can do is we can specify the model name and I'll show you where I get this model name or string in  a moment but for now this is basically just a distillbird model which is a smaller and faster version of bird.But it was pretrained on the same corpus and then you see it was also fine-tuned and this is just the name of the dataset:
+
+<img width="1968" height="674" alt="image" src="https://github.com/user-attachments/assets/d95c1e92-0905-494e-b93e-b21e73e1ebab" />
+
+In this case this is the English dataset from that stanford sentiment treebank version 2. So now if we have the model name, we can give this to our model with the argument.
+Now we'll switch this and see how we can use different models. First of all run this again and see this is still the same. We see this is still the same results, so it is worked and now we just use tis string to define out model. Now let's have a different approach. 
