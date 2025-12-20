@@ -142,5 +142,15 @@ This will sure all of our samples in our batch has the same length. In this case
 
 Then we see we get a dictionary and again and then we see keys attention IDs, attention mask.  
 <img width="2574" height="452" alt="image" src="https://github.com/user-attachments/assets/0c9ece2b-b2f0-4100-9ec3-039f5ed5c90c" />
-So the first one is for first sentence and the second one is for the second sentence. 
-time: 15:01
+So the first one is for first sentence and the second one is for the second sentence.
+input IDs--uniques IDs and attention masks are two sensors. 
+Now we can pass it to our model:
+<img width="710" height="192" alt="image" src="https://github.com/user-attachments/assets/6812a7fd-b734-458e-82ca-213659aa456f" />
+no_grad is for our gradient tracking. 
+
+<img width="778" height="180" alt="image" src="https://github.com/user-attachments/assets/9a2e8fd6-3097-4f07-a689-89c13eff3ec5" />
+with two asterisk--we unpack. In tansorflow we don't do this.
+<img width="828" height="212" alt="image" src="https://github.com/user-attachments/assets/66344e5c-f92f-480e-be67-af4eb76de568" />
+
+These are just the raw values.
+time: 16:26
