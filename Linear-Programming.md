@@ -17,16 +17,6 @@
 <img width="1752" height="844" alt="image" src="https://github.com/user-attachments/assets/8f3637f9-5cd2-463b-aa5c-ca93178b79ca" />
 
 
-## Student: can you explain step by step Simplex Method? Also is it an analytical approproach?
-## Teacher GE
+#Other topics
 
-<img width="1628" height="728" alt="image" src="https://github.com/user-attachments/assets/fd780e9e-fa3c-48bc-a1dc-4374e41260ec" />
-<img width="1802" height="674" alt="image" src="https://github.com/user-attachments/assets/ff04b66a-3b3e-4a58-be8c-487c2d084594" />
-
-<img width="1348" height="712" alt="image" src="https://github.com/user-attachments/assets/6c920381-c771-45e2-8432-329a50540611" />
-<img width="1312" height="444" alt="image" src="https://github.com/user-attachments/assets/8ca1785e-4a64-45db-829b-961b0680a714" />
-
-<img width="1298" height="566" alt="image" src="https://github.com/user-attachments/assets/c0c97656-4d6b-4a6d-acc4-6d2be8ed59c7" />
-
-<img width="1578" height="622" alt="image" src="https://github.com/user-attachments/assets/11cabf16-87d8-4f1d-b0a3-be55c47a28a1" />
-<img width="1202" height="808" alt="image" src="https://github.com/user-attachments/assets/09d388a4-7a7b-4f81-8418-a3da11df12ee" />
+1) [Simplex Approach]()
