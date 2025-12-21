@@ -164,4 +164,16 @@ Now let's do one more thing. Let's convert the label
 <img width="1648" height="606" alt="image" src="https://github.com/user-attachments/assets/51ef349a-af37-4cf8-aefd-e072d790094c" />
 <img width="2518" height="772" alt="image" src="https://github.com/user-attachments/assets/701a03f8-6b04-4d11-a4fa-8325050c8556" />
 
-time: 18:17
+Onve we have fine-tuned our tokenizer and model. we can save them and call them as required:
+
+<img width="1544" height="802" alt="image" src="https://github.com/user-attachments/assets/5e545f8f-0526-4d04-9ba9-f46e79fd467e" />
+
+<img width="1416" height="904" alt="image" src="https://github.com/user-attachments/assets/89684552-f241-4ed3-9662-f85d99bd1645" />
+
+<img width="1396" height="898" alt="image" src="https://github.com/user-attachments/assets/032d2777-d335-450c-8c41-ba10926e10f4" />
+
+Now let's see how we can use a different model.
+To fined  a model you can go to Hugging Faces's model hub:
+<img width="1580" height="874" alt="image" src="https://github.com/user-attachments/assets/bad9ad47-f6d4-412d-9aac-4b6ec985cdcc" />
+
+time: 29:14
