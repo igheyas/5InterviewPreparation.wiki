@@ -62,3 +62,21 @@
 <img width="1772" height="1078" alt="image" src="https://github.com/user-attachments/assets/350aa305-42d0-4e15-a119-20e292297e69" />
 <img width="1880" height="728" alt="image" src="https://github.com/user-attachments/assets/bb59808c-9ee0-4418-95ee-6a9f96f709e5" />
 
+<img width="1742" height="856" alt="image" src="https://github.com/user-attachments/assets/4203b6e1-0f58-4fdb-9d10-a540cf41b2c6" />
+<img width="2142" height="938" alt="image" src="https://github.com/user-attachments/assets/f45a8635-450b-41f4-a8d3-1e9ba1bc8c14" />
+<img width="994" height="500" alt="image" src="https://github.com/user-attachments/assets/10fb178f-d8b2-47fa-826f-26df20b29eb9" />
+<img width="1898" height="436" alt="image" src="https://github.com/user-attachments/assets/5a7d4b02-29cf-40b3-bb28-9ef77c9f07ed" />
+
+## Student: So I have multiple questions: you said: "Instead of making random, local moves like traditional MCMC, it introduces an auxiliary momentum variable and uses gradients of the log-posterior to simulate Hamiltonian dynamics." My questions: 1) what is auxiliary? 2)what is auxiliary momentum? 3) why log posterior is used instead of just posterior? 4) what is hamiltonian dynamics? 5) Is Hamiltonian goal is to draw a representative sample? 5) you said: "This allows the sampler to move smoothly through high-probability regions and make long-distance proposals with high acceptance, which reduces random-walk behaviour and improves mixing, especially in high-dimensional or correlated parameter spaces."--My question is what is proposal and what is long distance proposal
+
+## Teacher G
+<img width="1894" height="1082" alt="image" src="https://github.com/user-attachments/assets/63c2a3d6-1b25-4caa-ada2-7c0e264c7811" />
+
+<img width="1678" height="752" alt="image" src="https://github.com/user-attachments/assets/2529e93e-0881-49f2-87c5-d978937aec74" />
+
+<img width="1720" height="756" alt="image" src="https://github.com/user-attachments/assets/94e8e55c-43bd-4564-a730-dbc542982edc" />
+
+<img width="1312" height="1080" alt="image" src="https://github.com/user-attachments/assets/048510f3-c328-4aa2-8746-8cbb009094df" />
+
+<img width="2028" height="1122" alt="image" src="https://github.com/user-attachments/assets/c8c2312e-ca55-449b-bc13-209932fd2254" />
+<img width="1956" height="594" alt="image" src="https://github.com/user-attachments/assets/05ce4acf-216c-47fb-909f-5f4b6495a861" />
