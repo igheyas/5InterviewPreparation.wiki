@@ -20,3 +20,4 @@
 #Other topics
 
 1) [Simplex Approach](https://github.com/igheyas/5InterviewPreparation/wiki/Simplex-Method)
+2)[Interior Point Method]()
