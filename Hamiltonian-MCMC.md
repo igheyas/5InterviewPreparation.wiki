@@ -135,3 +135,30 @@
 <img width="1714" height="858" alt="image" src="https://github.com/user-attachments/assets/fecd0b3c-2a23-468b-8236-eddad45b2141" />
 
 ## Student: so you mean to keep high probability regions low energy we use negative log posterior instead of positive log posterior? 
+
+## Teacher G:
+<img width="1908" height="632" alt="image" src="https://github.com/user-attachments/assets/5ef92729-55c4-4eef-abdf-90a085ab17b5" />
+<img width="1262" height="932" alt="image" src="https://github.com/user-attachments/assets/6d82801c-19e3-444d-b8f8-a0c639f17619" />
+
+<img width="1656" height="1016" alt="image" src="https://github.com/user-attachments/assets/32bb48f9-0476-46dd-9fd0-9dce66f78d7e" />
+<img width="1742" height="850" alt="image" src="https://github.com/user-attachments/assets/6b50bc0d-406a-4966-8639-03c55242475a" />
+
+<img width="1596" height="304" alt="image" src="https://github.com/user-attachments/assets/8be335f1-1ad6-4bc2-9f72-ba3ddb022e40" />
+
+## Student: You said: "“It requires differentiable log-densities and can struggle with badly parameterised hierarchical models, although reparameterisation and NUTS usually help.”" Explain this in simple language. Explain what is NUTs and explain step by step how NUTS work?
+
+## Teacher G:
+<img width="1580" height="918" alt="image" src="https://github.com/user-attachments/assets/d3145d10-fce9-4908-87e9-22a8c2f4bf4d" />
+
+<img width="1632" height="836" alt="image" src="https://github.com/user-attachments/assets/d2617c38-7381-49e0-af57-f05e58fca09a" />
+<img width="1670" height="778" alt="image" src="https://github.com/user-attachments/assets/ce020291-e7ef-492c-a951-006fb57cebe9" />
+<img width="1812" height="870" alt="image" src="https://github.com/user-attachments/assets/fbb8697b-140c-4fd2-bd87-2e85f253ac8d" />
+
+<img width="1640" height="954" alt="image" src="https://github.com/user-attachments/assets/1b642b90-86f4-4c0f-b680-9c72ddd2cc83" />
+<img width="1406" height="652" alt="image" src="https://github.com/user-attachments/assets/7c36e521-f9c8-4eb0-8db4-55b9e1e2375e" />
+
+<img width="1694" height="912" alt="image" src="https://github.com/user-attachments/assets/0cbd7fe2-1f89-41ff-937c-7d0cbce7fe11" />
+<img width="1690" height="1026" alt="image" src="https://github.com/user-attachments/assets/7a43753d-34e6-461a-a6a5-bef2966f977a" />
+
+<img width="1728" height="714" alt="image" src="https://github.com/user-attachments/assets/38bd0810-eb5e-4e90-9203-c6acb37a7c98" />
+<img width="1712" height="480" alt="image" src="https://github.com/user-attachments/assets/4170c25d-8393-471f-9e5d-9403c92dcc72" />
