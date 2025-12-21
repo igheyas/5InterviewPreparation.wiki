@@ -4,11 +4,9 @@ Welcome to the 5InterviewPreparation wiki!
 # Topics
 1) [Data Reporting](https://github.com/igheyas/5InterviewPreparation/wiki/Data-Reporting)
 2) [Data Interrogation](https://github.com/igheyas/5InterviewPreparation/wiki/Data-Interrogation)
-3) [Hugging Face Tutorial](https://github.com/igheyas/5InterviewPreparation/wiki/Hugging-Face-Tutorial)
+3) [Python Tutorial](https://github.com/igheyas/5InterviewPreparation/wiki/Python-Tutorial)
+4) [State of the Art Algorithms]()
 
-4)[Pytorch tutorial](https://github.com/igheyas/5InterviewPreparation/wiki/Pytorch-Tutorial)
-
-5)[pyomo](https://github.com/igheyas/5InterviewPreparation/wiki/Pyomo)
 # Needs to be learned
 1) Knowledge about generic Algorithm (applying analytical, statistical and machine learning algorithms)
 2)Dataset Interrogation & my past experience
