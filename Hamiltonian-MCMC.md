@@ -114,3 +114,24 @@
 
 <img width="1730" height="750" alt="image" src="https://github.com/user-attachments/assets/c533b6d8-d836-4d71-97eb-a4bc87b8be8a" />
 <img width="1704" height="506" alt="image" src="https://github.com/user-attachments/assets/19495042-2ce0-4a73-96b9-9985face9c41" />
+
+## Student: why use negative log posterior distribution
+## Teacher G:
+
+<img width="1670" height="652" alt="image" src="https://github.com/user-attachments/assets/7458eefa-7cc2-4d61-ba20-3bccc3319a49" />
+
+<img width="1318" height="882" alt="image" src="https://github.com/user-attachments/assets/93fb0e0f-40fe-4f7c-aa1f-14dbfd617d6b" />
+<img width="1416" height="1058" alt="image" src="https://github.com/user-attachments/assets/6aee5d2a-1fea-443d-9765-d40e3d5aaf8f" />
+<img width="1268" height="488" alt="image" src="https://github.com/user-attachments/assets/47fba715-8029-4ac9-8d59-39f74a70ff00" />
+
+<img width="1266" height="1058" alt="image" src="https://github.com/user-attachments/assets/7c620788-13bf-441e-b9e9-1cb89ff8940c" />
+
+<img width="1322" height="550" alt="image" src="https://github.com/user-attachments/assets/ea73696a-d759-4689-bc3d-23798b2a1b52" />
+
+<img width="1924" height="680" alt="image" src="https://github.com/user-attachments/assets/ae8c04e5-7f58-4187-9932-684db1d0223e" />
+
+<img width="1710" height="808" alt="image" src="https://github.com/user-attachments/assets/3595bfba-6ba4-4aab-a616-701dd152221c" />
+
+<img width="1714" height="858" alt="image" src="https://github.com/user-attachments/assets/fecd0b3c-2a23-468b-8236-eddad45b2141" />
+
+## Student: so you mean to keep high probability regions low energy we use negative log posterior instead of positive log posterior? 
