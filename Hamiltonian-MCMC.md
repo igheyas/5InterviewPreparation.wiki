@@ -19,3 +19,13 @@
 <img width="1548" height="880" alt="image" src="https://github.com/user-attachments/assets/2c2336ca-2fdd-454c-83bc-3ddaf10d2776" />
 <img width="1590" height="874" alt="image" src="https://github.com/user-attachments/assets/7209b541-103b-4a32-92c5-a5023534e47b" />
 <img width="1400" height="616" alt="image" src="https://github.com/user-attachments/assets/bf0b311c-7c62-425b-988a-a4defebc7005" />
+<img width="1276" height="1008" alt="image" src="https://github.com/user-attachments/assets/c40f37f2-c23d-4bcb-bb19-e3eb263ffdfd" />
+<img width="1348" height="610" alt="image" src="https://github.com/user-attachments/assets/4c3479a2-a927-4ef9-bb7e-eee5b8e8e4f9" />
+<img width="1320" height="696" alt="image" src="https://github.com/user-attachments/assets/4ee66e54-cd9d-4d94-9f7e-176c64f757f9" />
+<img width="1726" height="1246" alt="image" src="https://github.com/user-attachments/assets/b5c23827-88a1-467c-8490-00c152cbe049" />
+<img width="972" height="864" alt="image" src="https://github.com/user-attachments/assets/01d94848-681c-42fc-a0eb-808dedad6b01" />
+<img width="1470" height="748" alt="image" src="https://github.com/user-attachments/assets/e011db6f-f730-4b87-b2c7-d4afb7f0b241" />
+<img width="1160" height="920" alt="image" src="https://github.com/user-attachments/assets/18af3ae6-0065-44d8-91fc-c9849137d035" />
+
+## Student: what is inertia?
+## Teacher G:
