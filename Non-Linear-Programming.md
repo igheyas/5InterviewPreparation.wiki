@@ -16,4 +16,4 @@
 
 # Algorithms to Learn
 
-1) [Gradient Decent & Stochastic Gradient]()
+1) [Gradient Decent & Stochastic Gradient](https://github.com/igheyas/5InterviewPreparation/wiki/Gradient-Decent-&-Stochastic-Gradient)
