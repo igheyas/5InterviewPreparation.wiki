@@ -12,3 +12,10 @@
 <img width="1700" height="938" alt="image" src="https://github.com/user-attachments/assets/bc9b6ae1-ee70-4016-bc43-515b75c6053d" />
 <img width="1548" height="608" alt="image" src="https://github.com/user-attachments/assets/117868f6-e787-455d-addc-a92d979b0fd5" />
 <img width="1598" height="838" alt="image" src="https://github.com/user-attachments/assets/e081b50c-5f34-4cfc-86c6-c04846faa695" />
+
+## Student: what is momentum, potential energy and kinetic energy--explain
+
+## Teacher G: 
+<img width="1548" height="880" alt="image" src="https://github.com/user-attachments/assets/2c2336ca-2fdd-454c-83bc-3ddaf10d2776" />
+<img width="1590" height="874" alt="image" src="https://github.com/user-attachments/assets/7209b541-103b-4a32-92c5-a5023534e47b" />
+<img width="1400" height="616" alt="image" src="https://github.com/user-attachments/assets/bf0b311c-7c62-425b-988a-a4defebc7005" />
