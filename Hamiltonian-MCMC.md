@@ -29,3 +29,29 @@
 
 ## Student: what is inertia?
 ## Teacher G:
+
+<img width="1710" height="804" alt="image" src="https://github.com/user-attachments/assets/c5b4a8cc-26ab-425d-bcb0-60c2ac0e01eb" />
+
+<img width="1214" height="424" alt="image" src="https://github.com/user-attachments/assets/9c0efbaf-180a-4039-8149-4e33c063bf8d" />
+
+<img width="1246" height="684" alt="image" src="https://github.com/user-attachments/assets/aa3b365f-cf80-4759-84b7-374de114eefc" />
+
+<img width="1332" height="610" alt="image" src="https://github.com/user-attachments/assets/f05c5c5a-87d1-4ec3-8375-c111afe770fd" />
+<img width="1412" height="498" alt="image" src="https://github.com/user-attachments/assets/ecace56a-0e47-4043-a9e5-5b1e1bd04b3d" />
+<img width="1130" height="802" alt="image" src="https://github.com/user-attachments/assets/88413cdf-34ef-4d77-be49-d4bcce564374" />
+<img width="830" height="562" alt="image" src="https://github.com/user-attachments/assets/fb6b4dad-9122-418c-bcbc-6dc6c547fb84" />
+<img width="670" height="342" alt="image" src="https://github.com/user-attachments/assets/e85ef026-0410-42ae-9e26-b7d8a730d8cc" />
+<img width="1154" height="604" alt="image" src="https://github.com/user-attachments/assets/6b01f357-0f8b-4558-b0e0-f21752c05010" />
+<img width="904" height="672" alt="image" src="https://github.com/user-attachments/assets/cc636700-467d-4374-957e-34add7e4ec58" />
+<img width="1644" height="672" alt="image" src="https://github.com/user-attachments/assets/07d9232f-27d7-474c-b91f-9567c72ffd56" />
+
+## StudentL: What is the purpose of using Hamiltonian MCMC: optimisation? Drawing optimal samples? or both?
+Teacher G:
+<img width="1746" height="1166" alt="image" src="https://github.com/user-attachments/assets/bf068a54-d122-41d5-b305-428fbb5c7b0f" />
+<img width="1930" height="492" alt="image" src="https://github.com/user-attachments/assets/03928605-5a1d-4b1c-8f2b-e964bcffaf0b" />
+<img width="1806" height="800" alt="image" src="https://github.com/user-attachments/assets/0a937e11-0563-4392-85ae-6b78f22c753e" />
+<img width="1428" height="762" alt="image" src="https://github.com/user-attachments/assets/50291820-b2cc-4f13-958e-696daba22603" />
+<img width="1210" height="540" alt="image" src="https://github.com/user-attachments/assets/3f53fc79-970c-4b70-96df-e4185b622089" />
+<img width="1088" height="546" alt="image" src="https://github.com/user-attachments/assets/116953c7-310c-4bd1-a5ea-64ec172425eb" />
+<img width="888" height="778" alt="image" src="https://github.com/user-attachments/assets/70e6aae3-0535-4277-b5fa-a6aa6ebc2f6a" />
+<img width="1138" height="734" alt="image" src="https://github.com/user-attachments/assets/e4ff9ae1-f928-4464-b9e5-a6036576693e" />
