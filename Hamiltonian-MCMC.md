@@ -46,7 +46,7 @@
 <img width="1644" height="672" alt="image" src="https://github.com/user-attachments/assets/07d9232f-27d7-474c-b91f-9567c72ffd56" />
 
 ## StudentL: What is the purpose of using Hamiltonian MCMC: optimisation? Drawing optimal samples? or both?
-Teacher G:
+## Teacher G:
 <img width="1746" height="1166" alt="image" src="https://github.com/user-attachments/assets/bf068a54-d122-41d5-b305-428fbb5c7b0f" />
 <img width="1930" height="492" alt="image" src="https://github.com/user-attachments/assets/03928605-5a1d-4b1c-8f2b-e964bcffaf0b" />
 <img width="1806" height="800" alt="image" src="https://github.com/user-attachments/assets/0a937e11-0563-4392-85ae-6b78f22c753e" />
@@ -55,3 +55,10 @@ Teacher G:
 <img width="1088" height="546" alt="image" src="https://github.com/user-attachments/assets/116953c7-310c-4bd1-a5ea-64ec172425eb" />
 <img width="888" height="778" alt="image" src="https://github.com/user-attachments/assets/70e6aae3-0535-4277-b5fa-a6aa6ebc2f6a" />
 <img width="1138" height="734" alt="image" src="https://github.com/user-attachments/assets/e4ff9ae1-f928-4464-b9e5-a6036576693e" />
+
+
+## Student: In job interview if I am asked what I know bout Hamiltonian MCMC--how should I say it--explain it simple spoken language
+## Teacher G:
+<img width="1772" height="1078" alt="image" src="https://github.com/user-attachments/assets/350aa305-42d0-4e15-a119-20e292297e69" />
+<img width="1880" height="728" alt="image" src="https://github.com/user-attachments/assets/bb59808c-9ee0-4418-95ee-6a9f96f709e5" />
+
