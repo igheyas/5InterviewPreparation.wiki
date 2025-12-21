@@ -85,3 +85,15 @@
 <img width="1670" height="1004" alt="image" src="https://github.com/user-attachments/assets/d5102012-6d25-4e2d-8612-c854fd6b6dd2" />
 <img width="1578" height="908" alt="image" src="https://github.com/user-attachments/assets/1c71bf4f-749f-4251-af6f-f6c9cbad340e" />
 
+<img width="1932" height="798" alt="image" src="https://github.com/user-attachments/assets/7a4cd9f2-2d19-4c2b-8c25-6bf6621c3c0a" />
+<img width="1774" height="552" alt="image" src="https://github.com/user-attachments/assets/3b54773c-76c4-48b5-a924-22813b3bf59e" />
+
+## Student: Now in interview, if I am asked what I understand about leapfrog --why it is used and how it works? Explain in simple spoken language
+
+## Teacher G
+<img width="1680" height="1096" alt="image" src="https://github.com/user-attachments/assets/4f2b845b-4269-4fbe-bc6a-48adad8bd1e3" />
+<img width="1696" height="628" alt="image" src="https://github.com/user-attachments/assets/44650417-aa67-48c0-b50b-c638038587d6" />
+
+<img width="1916" height="1040" alt="image" src="https://github.com/user-attachments/assets/5c4a8bba-1055-4cfa-812b-4b1f2c98522e" />
+
+<img width="1162" height="968" alt="image" src="https://github.com/user-attachments/assets/bcfe5f56-4fcb-4c64-8685-b02c4b635aaf" />
