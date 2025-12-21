@@ -97,3 +97,12 @@
 <img width="1916" height="1040" alt="image" src="https://github.com/user-attachments/assets/5c4a8bba-1055-4cfa-812b-4b1f2c98522e" />
 
 <img width="1162" height="968" alt="image" src="https://github.com/user-attachments/assets/bcfe5f56-4fcb-4c64-8685-b02c4b635aaf" />
+
+## Student: Now multiple questions: 1) what is gradient: is it change in error due to change in parameter values? 2) what is analytical methods and what is numerical methods? does analytical methods are calculus (differentiation, integration etc), algebra etc. 3) what is Euler method--explain
+
+## Teacher G:
+<img width="1642" height="964" alt="image" src="https://github.com/user-attachments/assets/4e84161b-9c9d-48e1-8662-abfd35f27845" />
+<img width="1774" height="926" alt="image" src="https://github.com/user-attachments/assets/c51fe75a-2452-4d34-8925-ca6a6a166f1a" />
+<img width="1694" height="824" alt="image" src="https://github.com/user-attachments/assets/16c590fb-8958-4484-a793-abb745908a27" />
+<img width="1248" height="894" alt="image" src="https://github.com/user-attachments/assets/147e8e44-9983-4762-b61d-ebabacdab148" />
+<img width="1528" height="974" alt="image" src="https://github.com/user-attachments/assets/20317338-eca5-4ceb-b6c2-86ec1e582bfa" />
