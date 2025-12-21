@@ -1,1 +1,1 @@
-1)[Bayesian Model]()
+1)[Bayesian Model](https://github.com/igheyas/5InterviewPreparation/wiki/Bayesian-Approach)
