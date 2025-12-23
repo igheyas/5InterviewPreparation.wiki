@@ -20,5 +20,5 @@
 
 [You said: "Each head attends differently; their outputs are concatenated."--what is head--a MLP?](https://github.com/igheyas/5InterviewPreparation/wiki/What-is-head)
 
-[Is ei′​ --scalar, vector or ma]()
+[Is ei′​ --scalar, vector or matrix](https://github.com/igheyas/5InterviewPreparation/wiki/Is-ei%E2%80%B2%E2%80%8B-scalar,-vector-or-matrix)
 
