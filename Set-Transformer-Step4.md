@@ -8,4 +8,6 @@
 <img width="1070" height="632" alt="image" src="https://github.com/user-attachments/assets/cfb36e6b-f322-42e8-9a8b-df7e6a950462" />
 <img width="1586" height="1012" alt="image" src="https://github.com/user-attachments/assets/b26f39c4-4923-459a-99ff-0d73ef08b14f" />
 
-[you said the attached. k was not in our model--we can include but what is its purpose. As far as I understand if we find relative weights we can use multiple linear models to estimate alpha and beta value--and then we can create beta function]()
+[you said the attached. k was not in our model--we can include but what is its purpose. As far as I understand if we find relative weights we can use multiple linear models to estimate alpha and beta value--and then we can create beta function](https://github.com/igheyas/5InterviewPreparation/wiki/what-is-k)
+
+[what is pooling what is attention pooling show it numerically step by step]()
