@@ -16,5 +16,7 @@
 
 <img width="1228" height="490" alt="image" src="https://github.com/user-attachments/assets/fbb2441c-0f6c-4a79-8c77-8252b8763339" />
 
-[What is dk]()
+[What is dk](https://github.com/igheyas/5InterviewPreparation/wiki/What-is-Dk)
+
+[You said: "Each head attends differently; their outputs are concatenated."--what is head--a MLP?]()
 
