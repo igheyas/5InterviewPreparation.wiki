@@ -14,4 +14,4 @@
 
 [see attached why the value of k and v is the same](https://github.com/igheyas/5InterviewPreparation/wiki/see-attached-why-the-value-of-k-and-v-is-the-same)
 
-[so will we get for each seen different g? will we combine all g? if yes, show step by step]()
+[so will we get for each seen different g? will we combine all g? if yes, show step by step](https://github.com/igheyas/5InterviewPreparation/wiki/so-will-we-get-for-each-seen-different-g%3F-will-we-combine-all-g%3F-if-yes,-show-step-by-step)
