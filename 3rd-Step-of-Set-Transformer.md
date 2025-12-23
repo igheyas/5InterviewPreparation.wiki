@@ -20,3 +20,5 @@
 
 [You said: "Each head attends differently; their outputs are concatenated."--what is head--a MLP?](https://github.com/igheyas/5InterviewPreparation/wiki/What-is-head)
 
+[Is ei′​ --scalar, vector or ma]()
+
