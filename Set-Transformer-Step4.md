@@ -10,4 +10,6 @@
 
 [you said the attached. k was not in our model--we can include but what is its purpose. As far as I understand if we find relative weights we can use multiple linear models to estimate alpha and beta value--and then we can create beta function](https://github.com/igheyas/5InterviewPreparation/wiki/what-is-k)
 
-[what is pooling what is attention pooling show it numerically step by step]()
+[what is pooling what is attention pooling show it numerically step by step](https://github.com/igheyas/5InterviewPreparation/wiki/what-is-pooling-what-is-attention-pooling-show-it-numerically-step-by-step)
+
+[see attached why the value of k and v is the same]()
