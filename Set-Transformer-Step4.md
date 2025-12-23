@@ -12,4 +12,6 @@
 
 [what is pooling what is attention pooling show it numerically step by step](https://github.com/igheyas/5InterviewPreparation/wiki/what-is-pooling-what-is-attention-pooling-show-it-numerically-step-by-step)
 
-[see attached why the value of k and v is the same]()
+[see attached why the value of k and v is the same](https://github.com/igheyas/5InterviewPreparation/wiki/see-attached-why-the-value-of-k-and-v-is-the-same)
+
+[so will we get for each seen different g? will we combine all g? if yes, show step by step]()
