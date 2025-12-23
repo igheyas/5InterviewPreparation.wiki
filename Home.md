@@ -6,7 +6,8 @@ Welcome to the 5InterviewPreparation wiki!
 2) [Data Interrogation](https://github.com/igheyas/5InterviewPreparation/wiki/Data-Interrogation)
 3) [Python Tutorial](https://github.com/igheyas/5InterviewPreparation/wiki/Python-Tutorial)
 4) [State of the Art Algorithms](https://github.com/igheyas/5InterviewPreparation/wiki/State-of-the-Algorithms)
-5)[My Algorithm]()
+
+5)[My Algorithm](https://github.com/igheyas/5InterviewPreparation/wiki/My-Algo1)
 
 # Needs to be learned
 1) Knowledge about generic Algorithm (applying analytical, statistical and machine learning algorithms)
