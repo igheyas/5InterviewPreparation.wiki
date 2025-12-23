@@ -20,4 +20,4 @@
 <img width="1902" height="568" alt="image" src="https://github.com/user-attachments/assets/b343fe94-00b2-420c-bf23-54b0af8c971a" />
 
 
-[First step of Set Transformer]()
+[First step of Set Transformer](https://github.com/igheyas/5InterviewPreparation/wiki/First-Step-of-Set-Transformer)
