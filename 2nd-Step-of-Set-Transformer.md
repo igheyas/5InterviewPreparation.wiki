@@ -13,4 +13,10 @@
 
 <img width="1382" height="724" alt="image" src="https://github.com/user-attachments/assets/1116ab2b-faf6-4884-9ef7-5d6d009f922d" />
 
+<img width="1604" height="908" alt="image" src="https://github.com/user-attachments/assets/8d5efd42-26cb-4c09-9917-41734f4f27f7" />
+<img width="1482" height="238" alt="image" src="https://github.com/user-attachments/assets/23f1a445-8839-461c-99d7-9901b21d027a" />
+
+<img width="1524" height="1080" alt="image" src="https://github.com/user-attachments/assets/748ac216-02af-4c18-b301-079a7c42f6c1" />
+
+
 [3rd step of Set Transformer](https://github.com/igheyas/5InterviewPreparation/wiki/3rd-Step-of-Set-Transformer)
