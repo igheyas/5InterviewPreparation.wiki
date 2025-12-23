@@ -9,5 +9,20 @@ It's cross platform--so you can use it on MAC, windows etc.
 
 <img width="1320" height="720" alt="image" src="https://github.com/user-attachments/assets/87927d8b-2ff4-4f36-a2ec-a9595d9cd255" />
 
+<img width="1272" height="738" alt="image" src="https://github.com/user-attachments/assets/06199d01-af20-41cf-b540-9abdcd193f94" />
 
-Time: 5:19
+you have to set values in the same order
+
+1) set
+3) then variables and parameters
+4) then constraints and 5) Objective.
+
+<img width="1408" height="710" alt="image" src="https://github.com/user-attachments/assets/3631a2d9-4399-4f62-84d6-9156fe4f6d7b" />
+
+Gurobipy is the user interfaces for accessing Guroby--which is a dolver
+
+# Pyomo is a framework for optimization, not a solver. Gurobipy ships with Guroby solver.  So if you want to install it, you need to acquire the solver package first.
+
+<img width="1304" height="722" alt="image" src="https://github.com/user-attachments/assets/2f5f98e1-3573-47b4-a4b9-729915ced423" />
+
+Time: 8:02
