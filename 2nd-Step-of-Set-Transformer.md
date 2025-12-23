@@ -18,5 +18,8 @@
 
 <img width="1524" height="1080" alt="image" src="https://github.com/user-attachments/assets/748ac216-02af-4c18-b301-079a7c42f6c1" />
 
+<img width="1524" height="1024" alt="image" src="https://github.com/user-attachments/assets/429709e1-f8c0-4d11-bf4a-de3239df9e5c" />
+
+<img width="1136" height="818" alt="image" src="https://github.com/user-attachments/assets/f2d151ab-0a36-42b8-9d4e-0ec247e37dbc" />
 
 [3rd step of Set Transformer](https://github.com/igheyas/5InterviewPreparation/wiki/3rd-Step-of-Set-Transformer)
