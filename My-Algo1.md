@@ -42,4 +42,4 @@
 <img width="1652" height="662" alt="image" src="https://github.com/user-attachments/assets/cd198240-238c-45a0-b7ea-b71a97b805a1" />
 <img width="1718" height="412" alt="image" src="https://github.com/user-attachments/assets/8dc05a79-323e-4165-b8e2-63647b133a21" />
 
-[Extension1]()
+[Extension1](https://github.com/igheyas/5InterviewPreparation/wiki/Extension1)
