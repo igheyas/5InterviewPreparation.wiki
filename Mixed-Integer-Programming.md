@@ -22,3 +22,7 @@
 <img width="1354" height="974" alt="image" src="https://github.com/user-attachments/assets/c1654882-a4b4-46ca-a174-7614fb8cbbce" />
 <img width="1594" height="690" alt="image" src="https://github.com/user-attachments/assets/3415af9c-e28a-4c54-b13b-6ec6bd88116f" />
 <img width="1536" height="910" alt="image" src="https://github.com/user-attachments/assets/0700597a-5365-42e9-8680-7ddd9731d93d" />
+
+[Simplex Method]()
+
+[Branch and Bound Method]()
