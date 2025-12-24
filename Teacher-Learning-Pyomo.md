@@ -39,3 +39,38 @@ model.limit = Constraint(
 
 ```
 <img width="1228" height="124" alt="image" src="https://github.com/user-attachments/assets/505f47b0-4944-4cd7-8b13-af7d92d86d72" />
+
+
+<img width="1262" height="204" alt="image" src="https://github.com/user-attachments/assets/5a46452a-1be8-462d-ad47-810ba681558e" />
+
+```python
+from pyomo.environ import *
+
+model = ConcreteModel()
+
+model.T = Set(initialize=[1,2,3])
+model.cost = Param(model.T, initialize={1:2, 2:3, 3:1})
+
+model.x = Var(model.T, domain=NonNegativeReals)
+
+model.obj = Objective(
+    expr=sum(model.cost[t] * model.x[t] for t in model.T),
+    sense=minimize
+)
+
+model.limit = Constraint(
+    expr=sum(model.x[t] for t in model.T) <= 10
+)
+
+solver = SolverFactory('glpk')
+solver.solve(model)
+
+model.x.display()
+
+```
+<img width="2022" height="914" alt="image" src="https://github.com/user-attachments/assets/90259975-b2a1-4f6c-a4b3-72ae080ee5a1" />
+
+<img width="1854" height="660" alt="image" src="https://github.com/user-attachments/assets/7460881a-d9d0-49c7-851e-38711b9bb469" />
+<img width="1952" height="752" alt="image" src="https://github.com/user-attachments/assets/25f133d1-e71f-4d45-8f4d-960f4a7413d6" />
+<img width="1674" height="500" alt="image" src="https://github.com/user-attachments/assets/28ca1a93-bd79-4ef9-8fd3-6b897a8d9acc" />
+<img width="1840" height="762" alt="image" src="https://github.com/user-attachments/assets/e938b381-e459-4dc0-9061-b6e3416755ee" />
