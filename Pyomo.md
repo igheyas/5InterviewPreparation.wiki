@@ -25,4 +25,7 @@ Gurobipy is the user interfaces for accessing Guroby--which is a dolver
 
 <img width="1304" height="722" alt="image" src="https://github.com/user-attachments/assets/2f5f98e1-3573-47b4-a4b9-729915ced423" />
 
-Time: 8:02
+# Guroby is the only solver of GurobyPy--it can solve limited things like mixed integer variants.
+
+In Guroby there are large number solver parameters --some of them are related to termination criteria. so it will be like in a mixed integer program, you might have the MIP gap which you can define to relative or absolute. You can define objective value threshold for termination or time limits. Or just say "Stop" when we get feasible solution. There are also options to specify how you want to do branching in branch and bound scheme. Which variables to prioritise. And there is whole other sorts of option just for defining how aggressively you try to add cuts whether it is MIR cuts or cover. There are 15 different types of cuts that Guroby will try to add on the fly. 
+Time: 13:08
