@@ -1,0 +1,41 @@
+<img width="1856" height="926" alt="image" src="https://github.com/user-attachments/assets/4a41266f-7c6b-4f16-93af-78ee9b5a838d" />
+<img width="1520" height="354" alt="image" src="https://github.com/user-attachments/assets/ba6b614c-3be6-46c9-bb80-cec614a03643" />
+<img width="1652" height="682" alt="image" src="https://github.com/user-attachments/assets/1a521fd6-bc54-464f-ae9f-312e719023ff" />
+<img width="1588" height="648" alt="image" src="https://github.com/user-attachments/assets/08ef2084-d3c7-4a36-9cdf-2447d7d8a683" />
+
+```python
+model.T = Set(initialize=[1,2,3])
+
+```
+
+<img width="612" height="144" alt="image" src="https://github.com/user-attachments/assets/a71b51ed-069d-4b9d-8889-f89d80eaa6e5" />
+
+```python
+model.cost = Param(model.T, initialize={1:2, 2:3, 3:1})
+```
+
+<img width="628" height="188" alt="image" src="https://github.com/user-attachments/assets/cbe81be2-b960-46c8-8641-c9b56271149a" />
+
+```python
+model.x = Var(model.T, domain=NonNegativeReals)
+
+```
+
+<img width="708" height="190" alt="image" src="https://github.com/user-attachments/assets/fdf4575e-4b23-4b70-8e27-fea29521a8ea" />
+
+```python
+model.obj = Objective(
+    expr=sum(model.cost[t] * model.x[t] for t in model.T),
+    sense=minimize
+)
+
+```
+<img width="444" height="146" alt="image" src="https://github.com/user-attachments/assets/07a844a2-09a2-4f72-944e-3fecf06a7001" />
+
+```python
+model.limit = Constraint(
+    expr=sum(model.x[t] for t in model.T) <= 10
+)
+
+```
+<img width="1228" height="124" alt="image" src="https://github.com/user-attachments/assets/505f47b0-4944-4cd7-8b13-af7d92d86d72" />
