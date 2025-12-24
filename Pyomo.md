@@ -1,4 +1,5 @@
-[teacher learning pyomo]()
+[teacher learning pyomo](https://github.com/igheyas/5InterviewPreparation/wiki/Teacher-Learning-Pyomo)
+
 Source:https://www.youtube.com/watch?v=pxCogCylmKs&t=71s
 
 <img width="1904" height="1054" alt="image" src="https://github.com/user-attachments/assets/78d9d0b1-2dcc-42dd-b4ba-0bfacdaf6c46" />
