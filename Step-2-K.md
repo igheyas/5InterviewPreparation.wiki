@@ -11,4 +11,4 @@
 <img width="1828" height="906" alt="image" src="https://github.com/user-attachments/assets/b0edbecc-314e-418f-9258-8f9ae66f5a71" />
 <img width="1704" height="688" alt="image" src="https://github.com/user-attachments/assets/08fb6887-b8b4-43d4-9ad9-d4c2021bf4d1" />
 
-[go to step3]()
+[go to step3](https://github.com/igheyas/5InterviewPreparation/wiki/step-3-k)
