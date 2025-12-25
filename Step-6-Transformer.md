@@ -8,7 +8,7 @@ MHA=Multi-Head Attention
 
 <img width="1696" height="584" alt="image" src="https://github.com/user-attachments/assets/b7c7a911-9d09-4b12-b64e-ab4e716abe80" />
 
-[6.1.2. Multi-head Self Attention]()
+[6.1.2. Multi-head Self Attention](https://github.com/igheyas/5InterviewPreparation/wiki/Multi-head-self-Attention)
 
 <img width="1658" height="458" alt="image" src="https://github.com/user-attachments/assets/95270ce9-fe57-4003-82c7-15f47f7e8f1e" />
 
