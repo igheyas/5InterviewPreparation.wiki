@@ -12,7 +12,7 @@ MHA=Multi-Head Attention
 
 <img width="1658" height="458" alt="image" src="https://github.com/user-attachments/assets/95270ce9-fe57-4003-82c7-15f47f7e8f1e" />
 
-[6.1.3. Residual add]()
+[6.1.3. Residual add](https://github.com/igheyas/5InterviewPreparation/wiki/Residual-Add)
 
 <img width="1630" height="402" alt="image" src="https://github.com/user-attachments/assets/5f9912d5-60bc-470d-aea4-e3754cb2463e" />
 [6.2.1. LayerNorm](https://github.com/igheyas/5InterviewPreparation/wiki/LayerNorm)
