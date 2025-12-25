@@ -63,7 +63,13 @@
 
 <img width="1574" height="360" alt="image" src="https://github.com/user-attachments/assets/74d1a598-2224-422c-938a-63916859efc4" />
 
-```
-#--- step 6 ---
+
+---step 6 ---
 
 <img width="1852" height="870" alt="image" src="https://github.com/user-attachments/assets/03cb501e-b0a5-4262-abd8-67faf3f179cd" />
+<img width="1884" height="1102" alt="image" src="https://github.com/user-attachments/assets/9f2828d2-b690-4b86-b2f9-4d5d2b8ef53c" />
+<img width="1656" height="644" alt="image" src="https://github.com/user-attachments/assets/5dc93412-7b45-4697-a66e-44fc2ca0c8ba" />
+<img width="1456" height="670" alt="image" src="https://github.com/user-attachments/assets/a0b40f94-1cfc-4213-83e2-066386b5152e" />
+<img width="970" height="846" alt="image" src="https://github.com/user-attachments/assets/50d2e4ce-ca68-4b0e-aef6-1cf675a2eb03" />
+
+<img width="1352" height="604" alt="image" src="https://github.com/user-attachments/assets/7db103c2-947a-44ec-81fc-d6b121f4159d" />
