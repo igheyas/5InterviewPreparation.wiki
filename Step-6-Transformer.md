@@ -49,6 +49,6 @@ MHA=Multi-Head Attention
 <img width="1790" height="1014" alt="image" src="https://github.com/user-attachments/assets/7a24f9d1-4494-45a7-84ea-610619e15ad6" />
 <img width="1934" height="798" alt="image" src="https://github.com/user-attachments/assets/a334ac7d-34b9-42fd-a45e-a46c3509b28e" />
 
-[Estimation of k value]()
+[Estimation of k value](https://github.com/igheyas/5InterviewPreparation/wiki/Estimation-of-K-value)
 
 
