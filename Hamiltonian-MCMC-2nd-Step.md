@@ -11,7 +11,8 @@
 
 <img width="1746" height="908" alt="image" src="https://github.com/user-attachments/assets/605ddea9-36f6-48bb-a725-49ba71767b7f" />
 
-[Hamiltonian MCMC My Algo 3rd step]()
+
+[Hamiltonian MCMC My Algo 3rd step](https://github.com/igheyas/5InterviewPreparation/wiki/Hamiltonian-MCMC-3rd-step)
 
 
 [back](https://github.com/igheyas/5InterviewPreparation/wiki/Hamiltonian-MCMC-First-step)
