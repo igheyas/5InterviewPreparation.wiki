@@ -6,11 +6,11 @@
 
 <img width="1682" height="398" alt="image" src="https://github.com/user-attachments/assets/49f34fdd-cbfd-465e-97a4-d1b361cba4f7" />
 
-[Understanding Prior k]()
+[Understanding Prior k](https://github.com/igheyas/5InterviewPreparation/wiki/k-Understanding-4B)
 
 <img width="1750" height="1004" alt="image" src="https://github.com/user-attachments/assets/a446c478-43da-4f2f-832f-349085bd09d4" />
 
-[Linkelihood linking D to K]()
+[Linkelihood linking D to K](https://github.com/igheyas/5InterviewPreparation/wiki/k-Understanding-4B)
 
 <img width="1266" height="522" alt="image" src="https://github.com/user-attachments/assets/c7e0ab4b-5679-4514-95c5-3992d59986d4" />
 
