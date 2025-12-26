@@ -10,5 +10,5 @@
 <img width="1006" height="372" alt="image" src="https://github.com/user-attachments/assets/25370ccf-30e5-4def-8fd0-d80120ffb20e" />
 
 
-[Hamiltionan MCMC]()
+[Hamiltionan MCMC](https://github.com/igheyas/5InterviewPreparation/wiki/Hamiltonian-6th-Step-K)
 [Back](https://github.com/igheyas/5InterviewPreparation/wiki/Hamiltonian-4th-Step-K-dist)
