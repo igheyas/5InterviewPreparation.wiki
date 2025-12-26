@@ -11,4 +11,4 @@
 <img width="1690" height="1172" alt="image" src="https://github.com/user-attachments/assets/f90d92d4-88f8-488d-aebb-14562606a819" />
 <img width="1562" height="582" alt="image" src="https://github.com/user-attachments/assets/761979c0-4860-448f-9030-afaa7be7fd4a" />
 
-[Back]()
+[Back](https://github.com/igheyas/5InterviewPreparation/wiki/HMC-5th-Step-Algo)
