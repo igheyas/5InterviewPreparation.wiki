@@ -24,5 +24,5 @@
 
 <img width="2046" height="1016" alt="image" src="https://github.com/user-attachments/assets/26fd48f2-b297-46f1-a475-2bfa9564acf7" />
 
-[Hamiltonian MCMC]()
+[Hamiltonian MCMC](https://github.com/igheyas/5InterviewPreparation/wiki/Hamiltonian-MCMC-First-step)
 [back](https://github.com/igheyas/5InterviewPreparation/wiki/step-3-k)
