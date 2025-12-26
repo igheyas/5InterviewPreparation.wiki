@@ -10,4 +10,6 @@
 <img width="1442" height="862" alt="image" src="https://github.com/user-attachments/assets/d1e0b067-0006-4db1-be27-4ed32dba348b" />
 <img width="1820" height="704" alt="image" src="https://github.com/user-attachments/assets/a392d06c-ec4a-4415-b45b-fdafe2c7397a" />
 
+[HMC 4th Step]()
+
 [back](https://github.com/igheyas/5InterviewPreparation/wiki/Hamiltonian-MCMC-2nd-Step)
