@@ -13,9 +13,8 @@
 <img width="1778" height="1042" alt="image" src="https://github.com/user-attachments/assets/84f286f2-c2c5-4d02-84ab-6dfff7634874" />
 
 <img width="1454" height="370" alt="image" src="https://github.com/user-attachments/assets/8a60c30e-09dd-40d5-8df8-af4fa4052ec2" />
-aaaaaaaaaaaaaaaa
-<img width="1342" height="276" alt="image" src="https://github.com/user-attachments/assets/3fa7c24c-3fa3-49da-93ba-9af312cc05a4" />
-<img width="1828" height="868" alt="image" src="https://github.com/user-attachments/assets/712cea4f-b61a-413f-8337-2ea6a193027b" />
+
+
 
 
 [back](https://github.com/igheyas/5InterviewPreparation/wiki/Step-4-K)
