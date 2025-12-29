@@ -124,7 +124,7 @@ map this extension directly onto the slides you’re planning for the second hal
 <img width="1192" height="354" alt="image" src="https://github.com/user-attachments/assets/3cf2b266-55ef-43b2-9bb9-68497c391cd4" />
 <img width="1696" height="1024" alt="image" src="https://github.com/user-attachments/assets/fbf02841-b661-4276-9b92-75a01ca6df95" />
 <img width="1502" height="868
-aaaaaaaaaaaaaa
+# aaaaaaaaaaaaaa
 <img width="1680" height="648" alt="image" src="https://github.com/user-attachments/assets/9724f71d-5a86-49f0-bc4f-f7112ec43022" />
 " alt="image" src="https://github.com/user-attachments/assets/d81b97bc-562b-4da7-a93c-17446dae6e10" />
 <img width="1898" height="896" alt="image" src="https://github.com/user-attachments/assets/8376760b-3810-48f5-83be-1bbcbedd7401" />
