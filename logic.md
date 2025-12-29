@@ -100,5 +100,22 @@ turn this into a single “Limitations & Future Work” slide, or
 
 map this extension directly onto the slides you’re planning for the second half of the talk.
 
+<img width="1968" height="594" alt="image" src="https://github.com/user-attachments/assets/0b6f4fb8-e029-40e7-9415-7ce6fb116d8c" />
+<img width="1692" height="558" alt="image" src="https://github.com/user-attachments/assets/3935918b-8d25-4a00-ad74-5cc6d1d64d8e" />
+<img width="1754" height="1072" alt="image" src="https://github.com/user-attachments/assets/356f52b4-9db7-41b0-8845-6318383aab24" />
+<img width="1764" height="784" alt="image" src="https://github.com/user-attachments/assets/5cd3cfa7-993e-40a5-baed-6460b2478f23" />
+<img width="1446" height="734" alt="image" src="https://github.com/user-attachments/assets/981ba819-0634-4833-9600-5b97d6798da8" />
+<img width="1824" height="1014" alt="image" src="https://github.com/user-attachments/assets/cbd7663a-7640-4f45-adaa-095b71be20d6" />
+<img width="1730" height="1086" alt="image" src="https://github.com/user-attachments/assets/e0ab21db-4fb6-46f8-ad04-bd0501bef592" />
+<img width="1802" height="948" alt="image" src="https://github.com/user-attachments/assets/3240cb2f-979c-46d4-9797-83323fa061da" />
+<img width="1526" height="998" alt="image" src="https://github.com/user-attachments/assets/c13bb3ae-d46a-471d-8df3-c590415b04e2" />
+<img width="1720" height="606" alt="image" src="https://github.com/user-attachments/assets/06d10d8a-8948-4d59-9aa0-5c5563e3bfa1" />
+<img width="1528" height="678" alt="image" src="https://github.com/user-attachments/assets/2a3e0390-fb90-4296-a7f7-3c7fa48b497e" />
+<img width="1368" height="664" alt="image" src="https://github.com/user-attachments/assets/ee9c6b54-6946-4185-97da-fca69080f279" />
+<img width="1702" height="770" alt="image" src="https://github.com/user-attachments/assets/35774a2b-28cc-40e1-88d0-14104360f7d1" />
+<img width="1730" height="706" alt="image" src="https://github.com/user-attachments/assets/285e251c-e0af-45c7-83d7-00f9988f9a04" />
+
+<img width="1746" height="912" alt="image" src="https://github.com/user-attachments/assets/079765a9-e89f-4077-abda-fd9f2f32da2c" />
+
 
 [Back](https://github.com/igheyas/5InterviewPreparation/wiki/My-Algo1)
