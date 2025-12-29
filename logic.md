@@ -160,6 +160,8 @@ map this extension directly onto the slides you’re planning for the second hal
 <img width="1180" height="610" alt="image" src="https://github.com/user-attachments/assets/212da0d7-4890-4633-8b18-1f935136bdf7" />
 <img width="1346" height="586" alt="image" src="https://github.com/user-attachments/assets/f4b53d61-249a-4eac-8bbd-6ee6c7fb17cf" />
 <img width="1618" height="676" alt="image" src="https://github.com/user-attachments/assets/4dc51a9c-5e18-4aef-b8d9-f26e75b5a33c" />
+<img width="1758" height="532" alt="image" src="https://github.com/user-attachments/assets/09af0066-37e6-454e-8e2e-d9808dfbf578" />
+<img width="1552" height="932" alt="image" src="https://github.com/user-attachments/assets/03411ff9-daa0-4296-a5df-e4b361dbf3df" />
 
 
 # [Back](https://github.com/igheyas/5InterviewPreparation/wiki/My-Algo1)
