@@ -121,5 +121,25 @@ map this extension directly onto the slides you’re planning for the second hal
 <img width="1102" height="206" alt="image" src="https://github.com/user-attachments/assets/7312a9f4-f3d6-4779-8a81-de6d26e580ed" />
 
 <img width="1684" height="698" alt="image" src="https://github.com/user-attachments/assets/ba0f71e2-fd94-4539-89e2-277ea6002071" />
+<img width="1192" height="354" alt="image" src="https://github.com/user-attachments/assets/3cf2b266-55ef-43b2-9bb9-68497c391cd4" />
+<img width="1696" height="1024" alt="image" src="https://github.com/user-attachments/assets/fbf02841-b661-4276-9b92-75a01ca6df95" />
+<img width="1502" height="868
+aaaaaaaaaaaaaa
+<img width="1680" height="648" alt="image" src="https://github.com/user-attachments/assets/9724f71d-5a86-49f0-bc4f-f7112ec43022" />
+" alt="image" src="https://github.com/user-attachments/assets/d81b97bc-562b-4da7-a93c-17446dae6e10" />
+<img width="1898" height="896" alt="image" src="https://github.com/user-attachments/assets/8376760b-3810-48f5-83be-1bbcbedd7401" />
+
+<img width="1184" height="432" alt="image" src="https://github.com/user-attachments/assets/ebaafdee-9378-4a51-8fae-fb794e20f9fa" />
+<img width="1748" height="632" alt="image" src="https://github.com/user-attachments/assets/5dd0159c-d17c-4ee7-b353-590b7de8f802" />
+<img width="1752" height="598" alt="image" src="https://github.com/user-attachments/assets/f3002b0f-948c-4a34-9243-2a1ad2830399" />
+<img width="1534" height="722" alt="image" src="https://github.com/user-attachments/assets/4d9d483f-deb6-483e-9182-860cbc54eead" />
+<img width="1304" height="708" alt="image" src="https://github.com/user-attachments/assets/8d525c46-9770-45be-be97-9cf7995fa1e5" />
+<img width="1388" height="772" alt="image" src="https://github.com/user-attachments/assets/b6dea076-2d3b-49bb-af9e-8d46a218ce9f" />
+<img width="1694" height="566" alt="image" src="https://github.com/user-attachments/assets/47f0f88e-cf9c-4215-8617-07036bfcf991" />
+<img width="1776" height="914" alt="image" src="https://github.com/user-attachments/assets/75137ab6-28a8-494b-8984-24843a8dc6df" />
+<img width="1604" height="734" alt="image" src="https://github.com/user-attachments/assets/32ff2763-98c9-47e1-bf57-8da41221520c" />
+<img width="1670" height="904" alt="image" src="https://github.com/user-attachments/assets/55d6abdb-855a-4e2b-8572-2a9e048126c0" />
+<img width="1602" height="894" alt="image" src="https://github.com/user-attachments/assets/5d6e5ac6-451c-4d3b-8d06-f34376046652" />
+<img width="1792" height="642" alt="image" src="https://github.com/user-attachments/assets/31492abe-3ff3-47fc-9a09-d0e3d1e303b5" />
 
 # [Back](https://github.com/igheyas/5InterviewPreparation/wiki/My-Algo1)
