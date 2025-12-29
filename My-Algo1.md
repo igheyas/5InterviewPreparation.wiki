@@ -1,4 +1,4 @@
-# [Final Algorithm]()
+# [Final Algorithm](https://github.com/igheyas/5InterviewPreparation/wiki/My-Final-Algorithm)
 
 <img width="1658" height="534" alt="image" src="https://github.com/user-attachments/assets/843778d4-d0e8-4c49-9d21-0b46190fbc09" />
 <img width="1606" height="778" alt="image" src="https://github.com/user-attachments/assets/fd9532ee-217e-4dca-b1b9-2dd4b5dd040a" />
