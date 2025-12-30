@@ -172,4 +172,18 @@ map this extension directly onto the slides you’re planning for the second hal
 <img width="1742" height="870" alt="image" src="https://github.com/user-attachments/assets/ba96ee6e-426a-416d-8e61-d9b5fe9f5bb2" />
 <img width="1638" height="722" alt="image" src="https://github.com/user-attachments/assets/3e4978f5-0442-4c69-99f6-48fe08fd959e" />
 
+## SoftMax Optimisation Problem
+
+<img width="1740" height="596" alt="image" src="https://github.com/user-attachments/assets/31d7d346-7182-49c3-9e8d-9f5c985bf012" />
+<img width="1842" height="928" alt="image" src="https://github.com/user-attachments/assets/9b5cd784-afdf-495a-baad-594d52ac3181" />
+<img width="1750" height="658" alt="image" src="https://github.com/user-attachments/assets/15065019-b59f-4209-9f5f-20b401fee6b2" />
+<img width="1296" height="888" alt="image" src="https://github.com/user-attachments/assets/98ad65d7-95be-4573-8fab-e161f59fd2b4" />
+<img width="1390" height="858" alt="image" src="https://github.com/user-attachments/assets/9fb30d9a-fb33-469c-8168-e06326d3c4bc" />
+<img width="1364" height="848" alt="image" src="https://github.com/user-attachments/assets/1848113c-4fd5-4ce7-91e4-86dead8f0637" />
+<img width="1140" height="900" alt="image" src="https://github.com/user-attachments/assets/87822a2d-0c70-4057-8562-904bfc46e5a6" />
+<img width="1234" height="914" alt="image" src="https://github.com/user-attachments/assets/94f0a6bd-8c45-4d3a-9efd-4a5d363939db" />
+<img width="1688" height="606" alt="image" src="https://github.com/user-attachments/assets/5ab58d3f-4b3b-48ba-85a0-2ad9bab00dd5" />
+<img width="1662" height="900" alt="image" src="https://github.com/user-attachments/assets/af53664b-963e-412f-a6b6-bf60ab29159c" />
+
+
 # [Back](https://github.com/igheyas/5InterviewPreparation/wiki/My-Algo1)
