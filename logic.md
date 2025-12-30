@@ -197,4 +197,15 @@ map this extension directly onto the slides you’re planning for the second hal
 <img width="1670" height="1086" alt="image" src="https://github.com/user-attachments/assets/55f0a239-8c30-4243-97af-de961ad77d96" />
 <img width="1118" height="364" alt="image" src="https://github.com/user-attachments/assets/778348c6-71dd-4632-9fb4-04121dc9b093" />
 
+<img width="1534" height="778" alt="image" src="https://github.com/user-attachments/assets/f187ac76-6d9d-42f4-bd64-a97caf5d7cb1" />
+<img width="1380" height="894" alt="image" src="https://github.com/user-attachments/assets/45fbc23d-33a4-4a53-801b-a2cda37246c1" />
+<img width="1190" height="1164" alt="image" src="https://github.com/user-attachments/assets/d7728bdf-7366-4aa1-9894-59d0be4bfa6d" />
+
+<img width="1296" height="1068" alt="image" src="https://github.com/user-attachments/assets/192c36f0-6219-4586-b38d-f6ed75eba9b0" />
+<img width="1318" height="654" alt="image" src="https://github.com/user-attachments/assets/bee0620a-3289-462f-a07a-691cd54f0039" />
+<img width="1406" height="1052" alt="image" src="https://github.com/user-attachments/assets/121fb1ec-77ec-43be-b52b-895504aa30f9" />
+<img width="1490" height="1214" alt="image" src="https://github.com/user-attachments/assets/013c0bd1-b13b-40d8-a037-346b287d453a" />
+<img width="1690" height="638" alt="image" src="https://github.com/user-attachments/assets/5d03f332-c845-4613-bbce-955839872244" />
+<img width="1538" height="644" alt="image" src="https://github.com/user-attachments/assets/250c7aec-ce77-4a6d-9d8f-aa4b44210f14" />
+
 # [Back](https://github.com/igheyas/5InterviewPreparation/wiki/My-Algo1)
