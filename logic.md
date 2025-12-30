@@ -208,4 +208,13 @@ map this extension directly onto the slides you’re planning for the second hal
 <img width="1690" height="638" alt="image" src="https://github.com/user-attachments/assets/5d03f332-c845-4613-bbce-955839872244" />
 <img width="1538" height="644" alt="image" src="https://github.com/user-attachments/assets/250c7aec-ce77-4a6d-9d8f-aa4b44210f14" />
 
+<img width="1584" height="840" alt="image" src="https://github.com/user-attachments/assets/70f9c8f9-a543-4d1d-8220-8af1f3676f01" />
+
+<img width="1374" height="1140" alt="image" src="https://github.com/user-attachments/assets/56226bf7-117b-49f2-989a-5c67633d6f15" />
+
+<img width="1552" height="794" alt="image" src="https://github.com/user-attachments/assets/22c106c6-2dec-485b-ba9d-2e01d8fbbdaf" />
+<img width="1424" height="980" alt="image" src="https://github.com/user-attachments/assets/48dcdaa8-6b62-4448-b5c8-b81927d521b7" />
+<img width="1498" height="988" alt="image" src="https://github.com/user-attachments/assets/7a08b12a-1fec-41b1-8770-5b6409cb408a" />
+<img width="1358" height="708" alt="image" src="https://github.com/user-attachments/assets/f27932dd-0f3d-4b48-a8bc-de34612857d8" />
+
 # [Back](https://github.com/igheyas/5InterviewPreparation/wiki/My-Algo1)
