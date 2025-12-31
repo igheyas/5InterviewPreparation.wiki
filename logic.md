@@ -217,4 +217,47 @@ map this extension directly onto the slides you’re planning for the second hal
 <img width="1498" height="988" alt="image" src="https://github.com/user-attachments/assets/7a08b12a-1fec-41b1-8770-5b6409cb408a" />
 <img width="1358" height="708" alt="image" src="https://github.com/user-attachments/assets/f27932dd-0f3d-4b48-a8bc-de34612857d8" />
 
+<img width="1326" height="292" alt="image" src="https://github.com/user-attachments/assets/e5abcfe1-eb6c-4e83-a06b-d1d3a9ad6578" />
+<img width="1700" height="842" alt="image" src="https://github.com/user-attachments/assets/f79040be-e1e7-47f0-aece-f3f148f39061" />
+<img width="1484" height="564" alt="image" src="https://github.com/user-attachments/assets/2d56f6b4-9d56-4c36-850e-ff8e544520f0" />
+<img width="1792" height="926" alt="image" src="https://github.com/user-attachments/assets/05b2189f-148e-44a6-b611-efef02961d46" />
+<img width="1414" height="688" alt="image" src="https://github.com/user-attachments/assets/b6223ed9-71f8-4b97-b7b3-7e0527c09933" />
+<img width="1786" height="786" alt="image" src="https://github.com/user-attachments/assets/ca23afa3-c8a7-420c-84f9-f223664ac965" />
+<img width="1892" height="718" alt="image" src="https://github.com/user-attachments/assets/413134eb-8204-47fe-926f-b62ff09bbed1" />
+
+<img width="1244" height="602" alt="image" src="https://github.com/user-attachments/assets/9ce053a1-1ae7-48cd-8b79-a3e3bdac3ab1" />
+<img width="2044" height="866" alt="image" src="https://github.com/user-attachments/assets/19acd9ee-80a7-4d87-b1ec-5c1d62107eda" />
+<img width="1462" height="570" alt="image" src="https://github.com/user-attachments/assets/061c1c02-5473-40f9-b81c-11e988413f95" />
+<img width="1622" height="994" alt="image" src="https://github.com/user-attachments/assets/b6d5f645-7a93-4a5e-8c2e-a1358665ee7c" />
+<img width="1784" height="944" alt="image" src="https://github.com/user-attachments/assets/4fd7d410-d228-49ac-bfba-d56b539304de" />
+<img width="1584" height="640" alt="image" src="https://github.com/user-attachments/assets/2a03ac67-1bc2-467d-8095-026f0c2e0a70" />
+
+<img width="1726" height="1114" alt="image" src="https://github.com/user-attachments/assets/3324b92f-da0d-459c-ad50-fb498dd01e0f" />
+<img width="1738" height="566" alt="image" src="https://github.com/user-attachments/assets/74b05978-bc1d-434a-b54a-ae8408a42d2b" />
+<img width="1600" height="1174" alt="image" src="https://github.com/user-attachments/assets/f4ac808f-c681-4d98-a6ae-4369206c8f7f" />
+<img width="1946" height="748" alt="image" src="https://github.com/user-attachments/assets/878b2daf-a736-4b35-bd40-9b74d200a612" />
+<img width="1730" height="842" alt="image" src="https://github.com/user-attachments/assets/83b528ff-8642-4e26-aeef-e325dbb0021c" />
+<img width="1890" height="1204" alt="image" src="https://github.com/user-attachments/assets/ef6b50f8-2e01-4068-bccd-65764ba94dbd" />
+<img width="1576" height="780" alt="image" src="https://github.com/user-attachments/assets/d02f5ac2-81b5-4157-a36a-bc9c87f0dfd4" />
+<img width="1454" height="1024" alt="image" src="https://github.com/user-attachments/assets/eb7984c0-2009-4f94-8225-4f7aa82ceced" />
+<img width="2004" height="810" alt="image" src="https://github.com/user-attachments/assets/9662af95-4f61-42a9-86b4-a27d3fd71d63" />
+<img width="1968" height="836" alt="image" src="https://github.com/user-attachments/assets/d51fb263-57c2-455a-b67a-42b4aef1d4f3" />
+<img width="2084" height="826" alt="image" src="https://github.com/user-attachments/assets/5c2f2ff7-9e81-4162-b8b8-a1b6198f22b2" />
+<img width="1514" height="934" alt="image" src="https://github.com/user-attachments/assets/bc87995b-f73f-4a22-9c75-0c08c747abb3" />
+<img width="1670" height="864" alt="image" src="https://github.com/user-attachments/assets/9a2c39d1-c9b8-4a9b-8d5e-0ba80c6a4f8a" />
+<img width="1410" height="1104" alt="image" src="https://github.com/user-attachments/assets/13ad29b6-d746-4c3e-87c1-31fb6991347a" />
+<img width="1710" height="1044" alt="image" src="https://github.com/user-attachments/assets/6ec5bedb-a47d-476f-943a-b8f10da53e2d" />
+<img width="1572" height="364" alt="image" src="https://github.com/user-attachments/assets/8010d190-9982-41ca-bc0a-c84aebf81e1c" />
+<img width="1644" height="994" alt="image" src="https://github.com/user-attachments/assets/1e8d3f7e-b324-4bde-90fb-1c56a2e120f6" />
+<img width="1504" height="740" alt="image" src="https://github.com/user-attachments/assets/909e419a-72e2-4670-8127-291f9120c1cc" />
+<img width="1390" height="646" alt="image" src="https://github.com/user-attachments/assets/49b851cb-03a1-48af-9433-10515b539473" />
+<img width="1752" height="814" alt="image" src="https://github.com/user-attachments/assets/94e60875-4fdd-459e-bb58-e40aa1c58885" />
+<img width="1818" height="606" alt="image" src="https://github.com/user-attachments/assets/e3338e40-1eac-42d9-9302-23506b4ddb13" />
+<img width="1618" height="970" alt="image" src="https://github.com/user-attachments/assets/8524634a-9135-453e-80cc-c7aaab90ca01" />
+<img width="1698" height="978" alt="image" src="https://github.com/user-attachments/assets/8b784b88-0e6b-4d9e-89a2-51a42f28dcf4" />
+<img width="1288" height="870" alt="image" src="https://github.com/user-attachments/assets/3556860a-fd6a-419e-86da-db6c03185b72" />
+<img width="1812" height="926" alt="image" src="https://github.com/user-attachments/assets/faa6efc5-1771-4b52-9571-99471dd59e97" />
+<img width="1470" height="922" alt="image" src="https://github.com/user-attachments/assets/29bb3387-fbfc-4303-a866-e10cd590eb49" />
+<img width="1316" height="370" alt="image" src="https://github.com/user-attachments/assets/eff0fae8-048d-4475-9085-be128a8cb9a1" />
+
 # [Back](https://github.com/igheyas/5InterviewPreparation/wiki/My-Algo1)
