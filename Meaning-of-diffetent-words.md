@@ -19,3 +19,6 @@
 # Audit
 <img width="1394" height="466" alt="image" src="https://github.com/user-attachments/assets/244cd0c8-803d-4e24-8b51-6c05b5f1bd5a" />
 
+# Red-Teaming
+
+Red teaming is a proactive cybersecurity strategy where ethical hackers simulate real-world attacks—spanning technical, human, and physical vulnerabilities—to identify and address security weaknesses before malicious actors exploit them.
