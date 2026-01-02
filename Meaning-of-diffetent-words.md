@@ -12,4 +12,8 @@
 # Human Triage
 <img width="1356" height="464" alt="image" src="https://github.com/user-attachments/assets/1ad02284-c5e0-4aea-9fc3-5b7488b584d1" />
 
+# Corroborate
+
+<img width="1174" height="334" alt="image" src="https://github.com/user-attachments/assets/6f2d5222-c2aa-46ab-9abe-8605f1b0438d" />
+
 
