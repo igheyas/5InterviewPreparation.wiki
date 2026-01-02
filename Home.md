@@ -8,7 +8,8 @@ Welcome to the 5InterviewPreparation wiki!
 4) [State of the Art Algorithms](https://github.com/igheyas/5InterviewPreparation/wiki/State-of-the-Algorithms)
 
 5)[My Algorithm](https://github.com/igheyas/5InterviewPreparation/wiki/My-Algo1)
-6) [Qualitative Research Methodologies]()
+6) [Qualitative Research Methodologies](https://github.com/igheyas/5InterviewPreparation/wiki/Qualitative-Research-Methodologies)
+
 7) [Meaning Important Words]()
 
 # Needs to be learned
