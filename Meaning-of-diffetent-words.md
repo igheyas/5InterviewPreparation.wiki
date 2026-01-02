@@ -2,3 +2,14 @@
 
 <img width="1422" height="386" alt="image" src="https://github.com/user-attachments/assets/bd76f7ad-982b-460d-a9b8-480e4f49a10e" />
 
+
+# Triage
+
+<img width="1328" height="444" alt="image" src="https://github.com/user-attachments/assets/bd735371-0c39-4dc7-a6aa-6ea1c81d4e8f" />
+
+<img width="1378" height="670" alt="image" src="https://github.com/user-attachments/assets/eabed63e-1324-469f-a51e-21d5c84f5434" />
+
+# Human Triage
+<img width="1356" height="464" alt="image" src="https://github.com/user-attachments/assets/1ad02284-c5e0-4aea-9fc3-5b7488b584d1" />
+
+
