@@ -47,3 +47,11 @@ Red teaming is a proactive cybersecurity strategy where ethical hackers simulate
 <img width="1350" height="354" alt="image" src="https://github.com/user-attachments/assets/a30122e1-bf84-4d5b-a8b3-a1647990abaf" />
 
 
+## Traversal
+<img width="1366" height="520" alt="image" src="https://github.com/user-attachments/assets/426877a6-cfb5-4228-badc-5a55f28911b1" />
+
+## Parse
+
+<img width="1646" height="1154" alt="image" src="https://github.com/user-attachments/assets/213c9df2-29c6-41df-9319-3931dbdd0c0e" />
+
+<img width="1590" height="376" alt="image" src="https://github.com/user-attachments/assets/059c6092-d55a-4a17-b17f-0f675a93ed6b" />
